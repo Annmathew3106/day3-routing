@@ -1,0 +1,106 @@
+/* Full viewport setup */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #8B0000); /* black → red */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar is at the top, normal flow */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #8B0000, #000000);
+  color: #fff;
+}
+
+/* Navbar links styling */
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #ff6666;
+}
+
+.navbar-links a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #ff4d4d;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* Hero text using body pseudo-element */
+body::after {
+  content: "HASH";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 120px;
+  font-weight: bold;
+  color: #ff4d4d;
+  text-align: center;
+  text-shadow:
+    0 0 10px #ff4d4d,
+    0 0 20px #ff1a1a,
+    0 0 30px #ff1a1a,
+    0 0 40px #ff4d4d,
+    0 0 50px #ff1a1a,
+    0 0 60px #ff4d4d;
+  animation: glow 2s ease-in-out infinite alternate;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Glow animation */
+@keyframes glow {
+  0% { text-shadow: 0 0 10px #ff4d4d, 0 0 20px #ff1a1a, 0 0 30px #ff1a1a, 0 0 40px #ff4d4d, 0 0 50px #ff1a1a, 0 0 60px #ff4d4d; }
+  50% { text-shadow: 0 0 20px #ff4d4d, 0 0 30px #ff1a1a, 0 0 40px #ff1a1a, 0 0 50px #ff4d4d, 0 0 60px #ff1a1a, 0 0 80px #ff4d4d; }
+  100% { text-shadow: 0 0 10px #ff4d4d, 0 0 20px #ff1a1a, 0 0 30px #ff1a1a, 0 0 40px #ff4d4d, 0 0 50px #ff1a1a, 0 0 60px #ff4d4d; }
+}
+
+/* Floating particle effect */
+body::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 2px, transparent 2px);
+  background-size: 20px 20px;
+  animation: floatParticles 5s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+  mix-blend-mode: lighten;
+}
+
+@keyframes floatParticles {
+  0% { background-position: 0 0; }
+  100% { background-position: 100px 100px; }
+}

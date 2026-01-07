@@ -1,0 +1,77 @@
+/* Page background */
+.events-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #000000, #8B0000);
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.events-title {
+  text-align: center;
+  font-size: 52px;
+  margin-bottom: 40px;
+  color: #ff4d4d;
+  text-shadow:
+    0 0 10px rgba(255, 77, 77, 0.8),
+    0 0 20px rgba(255, 0, 0, 0.6);
+}
+
+/* Grid layout: 3 per row */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Event card */
+.event-card {
+  padding: 30px;
+  background: linear-gradient(145deg, #0a0a0a, #1a0000);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 77, 77, 0.3);
+  text-align: center;
+  color: #ffffff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow:
+    0 0 15px rgba(255, 0, 0, 0.3),
+    inset 0 0 10px rgba(255, 0, 0, 0.15);
+}
+
+/* Hover effect */
+.event-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow:
+    0 0 25px rgba(255, 0, 0, 0.6),
+    0 0 50px rgba(255, 0, 0, 0.3);
+}
+
+/* Event heading */
+.event-card h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ff4d4d;
+}
+
+/* Event description */
+.event-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #f2f2f2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}

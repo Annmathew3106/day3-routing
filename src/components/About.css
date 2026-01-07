@@ -1,0 +1,52 @@
+/* Page background */
+.about-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000000, #8B0000);
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Main content box */
+.about-box {
+  max-width: 900px;
+  padding: 40px;
+  background: linear-gradient(145deg, #0a0a0a, #1a0000);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 77, 77, 0.3);
+  color: #ffffff;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow:
+    0 0 20px rgba(255, 0, 0, 0.3),
+    inset 0 0 15px rgba(255, 0, 0, 0.15);
+}
+
+/* Hover effect */
+.about-box:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 30px rgba(255, 0, 0, 0.6),
+    0 0 60px rgba(255, 0, 0, 0.3);
+}
+
+/* Heading */
+.about-box h1 {
+  font-size: 48px;
+  margin-bottom: 25px;
+  color: #ff4d4d;
+  text-shadow:
+    0 0 10px rgba(255, 77, 77, 0.8),
+    0 0 20px rgba(255, 0, 0, 0.6);
+}
+
+/* Paragraphs */
+.about-box p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  color: #f2f2f2;
+}
