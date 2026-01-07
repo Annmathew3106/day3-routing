@@ -13,10 +13,7 @@ const Navbar = () => {
 
   return (
     <nav className={`navbar ${scrolled ? "scrolled" : ""}`}>
-      {/* Logo */}
       <div className="navbar-logo">HASH</div>
-
-      {/* Links */}
       <div className="navbar-links">
         <Link to="/home" className="nav-box">Home</Link>
         <Link to="/about" className="nav-box">About</Link>
